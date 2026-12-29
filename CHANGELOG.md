@@ -20,8 +20,8 @@ Existing data and backups keep working: the storage key and the backup format ar
 
 ### Changed
 
-- New app icon: a flexed back in front of a weight plate. One consistent set of icons inside the app.
-- New look built on the icon: deep red panels with the plate rings, floating tab bar, grouped cards, new heading typeface, warmer dark and light themes.
+- New app icon: a red kettlebell with a fierce look, on black. One consistent set of icons inside the app.
+- New black and red look: red panels with plate rings, floating tab bar, grouped cards, new heading typeface, neutral dark and light themes.
 - Today shows a ring for each muscle, the log shows a date tile for each session, Plans opens with the one in use, and the progress chart is filled.
 - Health is now Profile, split into clear sections.
 - The plan builder shows the main choices first and keeps the rest in collapsible rows.
